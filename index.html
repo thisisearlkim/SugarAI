@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Design Dashboard and Prediction Card</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="dashboard">
+    <header class="top-bar">
+      <div class="brand">
+        <div class="brand-mark"></div>
+        <p class="brand-name">Design Dashboard</p>
+      </div>
+
+      <button class="user-pill" type="button" aria-label="Current user">
+        <span class="user-avatar">EK</span>
+        <span class="user-name">Earl Kim</span>
+      </button>
+    </header>
+
+    <section class="kpi-row" aria-label="Key metrics">
+      <article class="kpi-card">
+        <p class="kpi-label">Revenue</p>
+        <p class="kpi-value">$15.2K</p>
+        <p class="kpi-sub">+12.6% vs last week</p>
+      </article>
+
+      <article class="kpi-card">
+        <p class="kpi-label">Orders</p>
+        <p class="kpi-value">2,345</p>
+        <p class="kpi-sub">+7.9% vs last week</p>
+      </article>
+
+      <article class="kpi-card">
+        <p class="kpi-label">Conversion</p>
+        <p class="kpi-value">4.78%</p>
+        <p class="kpi-sub">+0.8 pt vs last week</p>
+      </article>
+    </section>
+
+    <section class="content-row" aria-label="Performance and summary">
+      <article class="panel chart-panel">
+        <div class="panel-head">
+          <h2>Sales Performance</h2>
+          <p>Last 30 days</p>
+        </div>
+
+        <svg class="chart" viewBox="0 0 700 280" role="img" aria-label="Sales line chart">
+          <line x1="40" y1="30" x2="40" y2="240" class="axis"></line>
+          <line x1="40" y1="240" x2="670" y2="240" class="axis"></line>
+
+          <g class="grid">
+            <line x1="40" y1="60" x2="670" y2="60"></line>
+            <line x1="40" y1="100" x2="670" y2="100"></line>
+            <line x1="40" y1="140" x2="670" y2="140"></line>
+            <line x1="40" y1="180" x2="670" y2="180"></line>
+            <line x1="40" y1="220" x2="670" y2="220"></line>
+          </g>
+
+          <polyline
+            class="line"
+            points="40,200 95,188 150,150 205,160 260,132 315,146 370,121 425,92 480,118 535,103 590,132 645,114"
+          ></polyline>
+
+          <g class="dots">
+            <circle cx="40" cy="200" r="5"></circle>
+            <circle cx="95" cy="188" r="5"></circle>
+            <circle cx="150" cy="150" r="5"></circle>
+            <circle cx="205" cy="160" r="5"></circle>
+            <circle cx="260" cy="132" r="5"></circle>
+            <circle cx="315" cy="146" r="5"></circle>
+            <circle cx="370" cy="121" r="5"></circle>
+            <circle cx="425" cy="92" r="5"></circle>
+            <circle cx="480" cy="118" r="5"></circle>
+            <circle cx="535" cy="103" r="5"></circle>
+            <circle cx="590" cy="132" r="5"></circle>
+            <circle cx="645" cy="114" r="5"></circle>
+          </g>
+        </svg>
+      </article>
+
+      <article class="panel summary-panel">
+        <div class="panel-head">
+          <h2>Today Summary</h2>
+          <p>Auto-updated</p>
+        </div>
+
+        <div class="summary-item">
+          <span>Net profit</span>
+          <strong>$3,480</strong>
+        </div>
+        <div class="summary-item">
+          <span>Refunds</span>
+          <strong>$420</strong>
+        </div>
+        <div class="summary-item">
+          <span>Active users</span>
+          <strong>8,904</strong>
+        </div>
+
+        <button class="primary-btn" type="button">Generate report</button>
+      </article>
+    </section>
+
+    <section aria-label="Prediction cards">
+      <div class="section-head">
+        <h2>AI Card Prediction</h2>
+        <button type="button" class="ghost-btn">View all</button>
+      </div>
+
+      <div class="prediction-grid">
+        <article class="prediction-card accent-orange">
+          <header>
+            <h3>Campaign A</h3>
+            <span>72%</span>
+          </header>
+          <p>Expected uplift in next 7 days.</p>
+          <footer>Stable trend</footer>
+        </article>
+
+        <article class="prediction-card accent-pink">
+          <header>
+            <h3>Campaign B</h3>
+            <span>64%</span>
+          </header>
+          <p>Likely to peak over weekend traffic.</p>
+          <footer>Watch spend</footer>
+        </article>
+
+        <article class="prediction-card accent-orange">
+          <header>
+            <h3>Campaign C</h3>
+            <span>69%</span>
+          </header>
+          <p>Steady response with low volatility.</p>
+          <footer>Low risk</footer>
+        </article>
+
+        <article class="prediction-card accent-red">
+          <header>
+            <h3>Campaign D</h3>
+            <span>41%</span>
+          </header>
+          <p>Downtrend detected in recent window.</p>
+          <footer>Needs action</footer>
+        </article>
+
+        <article class="prediction-card accent-orange">
+          <header>
+            <h3>Campaign E</h3>
+            <span>58%</span>
+          </header>
+          <p>Moderate growth with higher confidence.</p>
+          <footer>Review creative</footer>
+        </article>
+
+        <article class="prediction-card accent-orange">
+          <header>
+            <h3>Campaign F</h3>
+            <span>61%</span>
+          </header>
+          <p>Positive movement in high-value segment.</p>
+          <footer>Scale gradually</footer>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
